@@ -1,0 +1,90 @@
+/* You can add global styles to this file, and also import other style files */
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header {
+    flex-shrink: 0;
+}
+
+:root {
+    --border-color: #06b6d4;
+    --main-back-color: #0f172a;
+    --sub-back-color: #1e293b;
+    --primary-color: #06b6d4;
+    --second--color: #8b5cf6;
+    --text-color: #f8fafc;
+    --text-sub-color: #94a3b8;
+    --link-color: #f8fafc;
+
+    font-size: large;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+.mainBackground{
+  background: var(--main-back-color);
+}
+.subBackground{
+  background: var(--sub-back-color);
+}
+.primaryColor{
+  color: var(--primary-color);
+}
+.primaryColorElement{
+  background: var(--primary-color);
+}
+.secondColor{
+  background: var(--second--color);
+}
+.textColor{
+  color: var(--text-color);
+}
+.textSecondColor{
+  color: var(--text-sub-color);
+}
+.primaryButton{
+  color: var(--primary-color);
+  background: var(--sub-back-color);
+  border: 1px solid var(--primary-color);
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a:visited {
+  color: var(--link-color);
+}
+a:hover {
+  color: var(--second--color);
+}
+
+
+.engine{
+    color: #0bbb89;
+    background: #044230;
+    border: 1px solid #0bbb89;
+}
+
+.language{
+    color: #bb920b;
+    background: #523f04;
+    border: 1px solid #bb920b;
+}
+
+.normal{
+    color: #06b6d4;
+    background: #063158;
+    border: 1px solid #06b6d4;
+}

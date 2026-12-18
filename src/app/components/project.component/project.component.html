@@ -1,0 +1,117 @@
+
+<article (click)="toggleDetails()" class="projectDescription">
+    <section >
+        <section class="projectHeader">
+            <section class="projectName">{{project?.name}}</section>
+            <section class="projectYear textSecondColor">({{project?.year}})</section>
+        </section>
+        <section>
+            <div class="screenshotContainer">
+                <img class="screenshot" src="/{{project?.img}}" alt="Screenshot_{{project?.name}}">
+                <!-- <img class="expandIcon" src="down_white.png" alt="Expand Icon" [class.isExpanded]="showDetails"> -->
+            </div>
+            <p class="projectShortDescription">{{project?.description}}</p>
+            <section class="skills">
+                @for (skill of project?.skills; track $index) {
+                    <div class="skill {{getVisual(skill)}}">{{skill}}</div>
+                }
+            </section>
+        </section>
+        @if(project?.referenceUrl)
+        {
+            <section>
+                <p><a [href]="project.referenceUrl" target="_blank" rel="noopener noreferrer">{{project.referenceTag}}</a></p>
+            </section>
+        }
+    </section>
+    <section>
+        
+    </section>
+    <section
+        class="projectDetails"
+        [class.isExpanded]="showDetails"
+        [attr.aria-hidden]="!showDetails">
+        <div class="projectDetailsContent">
+            <p class="teamSize" [class.isVisible]="hasTeamSize(project)"><strong>Teamgröße:</strong> {{project?.teamSize}}</p>
+            <p><strong>Meine Aufgaben:</strong></p>
+            <ul>
+                @for (task of project?.tasks; track $index) 
+                {
+                    <li>{{task}}</li>
+                }
+            </ul>
+        </div>
+    </section>
+    <img class="expandIcon" src="down_white.png" alt="Expand Icon" [class.isExpanded]="showDetails">
+</article>
+
+<!-- <article (click)="toggleDetails()">
+    <mat-card class="projectDescription">
+        <mat-card-header>
+            <mat-card-title>{{project?.name}}</mat-card-title>
+            ({{project?.year}})
+        </mat-card-header>
+        <mat-card-content>
+            <img  src="/{{project?.img}}" alt="Screenshot_{{project?.name}}">
+            <p class="textSecondColor">{{project?.description}}</p>
+            <section class="skills">
+                @for (skill of project?.skills; track $index) {
+                    <div class="skill {{getVisual(skill)}}">{{skill}}</div>
+                }
+            </section>
+        </mat-card-content>
+        @if(project?.referenceUrl)
+        {
+            <mat-card-footer>
+
+                <p><a [href]="project.referenceUrl" target="_blank" rel="noopener noreferrer">{{project.referenceTag}}</a></p>
+            </mat-card-footer>
+        }
+    </mat-card>
+    <section>
+        @if(showDetails)
+        {
+            <p><b>Teamgröße:</b> {{project?.teamSize}}</p>
+            <p><b>Meine Aufgaben:</b></p>
+            <ul>
+                @for (task of project?.tasks; track $index) 
+                {
+                    <li>{{task}}</li>
+                }
+            </ul>
+        }
+    </section>
+</article> -->
+
+
+
+<!-- <div class="projectEntry" (click)="toggleDetails()">
+    <img src="/{{project?.img}}" alt="Screenshot">
+    <div class="projectTitle">
+        <p>{{project?.name}}</p>
+    </div>
+    <div class="projectDescription">
+        {{project?.description}}
+    </div>
+    <div class="skills">
+        @for (skill of project?.skills; track $index) {
+            <div class="skill">{{skill}}</div>
+        }
+    </div>
+    @if(project?.referenceUrl)
+    {
+        <br>
+        <p><a [href]="project.referenceUrl" target="_blank" rel="noopener noreferrer">{{project.referenceTag}}</a></p>
+    }
+    @if(showDetails)
+    {
+        <p><b>Teamgröße:</b> {{project?.teamSize}} Programmierer</p>
+        <p><b>Meine Aufgaben:</b></p>
+        <ul>
+            @for (task of project?.tasks; track $index) 
+            {
+                <li>{{task}}</li>
+            }
+        </ul>
+    }
+</div> -->

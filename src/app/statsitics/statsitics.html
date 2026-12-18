@@ -1,0 +1,10 @@
+<article>
+    <p>Als begeisterter Civilisation Spieler dürfen ein paar statistiken nicht fehlen</p>
+    <h2>Statistik:</h2>
+    <h3>Mehrfach Skils</h3>
+    <ul class="skillList">
+        @for (skill of usedSkills; track $index) {
+            <li>{{skill.name}}: {{skill.count}}</li>
+        }
+    </ul>
+</article>

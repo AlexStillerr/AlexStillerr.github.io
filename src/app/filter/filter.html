@@ -1,0 +1,28 @@
+<article class="filter">
+    <section>
+        <h2>Alle Projekte ( {{projectCount}}/{{projectMax}} )</h2>
+    </section>
+    <section class="filterContainer" >
+        <div class="filterButton subBackground" (click)="openFilter = !openFilter">
+            <p>Filter</p>
+            <img class="expandIcon" src="down_white.png" alt="Expand Icon" [class.isExpanded]="openFilter">
+        </div>
+        <p class="filterButton subBackground" (click)="resetFilter()">Filter löschen</p>
+    </section>
+    <section class="filterDetails" [class.isOpen]="openFilter">
+        <div class="filterDetailsContent">
+            <app-checkbox-catagory 
+                title="Programmier Sprache" titleLayout="language" 
+                [skillList]="codingSkillList()" (onSelected)="selectSkill($event)">
+            </app-checkbox-catagory>
+            <app-checkbox-catagory 
+                title="Entwicklungsumgebung" titleLayout="engine" 
+                [skillList]="engineSkillList()" (onSelected)="selectSkill($event)">
+            </app-checkbox-catagory>
+            <app-checkbox-catagory 
+                title="Techniken" titleLayout="normal" 
+                [skillList]="technicSkillList()" (onSelected)="selectSkill($event)">
+            </app-checkbox-catagory>
+        </div>
+    </section>
+</article>

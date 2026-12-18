@@ -1,0 +1,601 @@
+[
+    {
+      "id":0,
+        "img":"converted/DestructionDudes.png",
+        "name":"Destruction Dudes",
+        "year":"2023",
+        "category":["Game"],
+        "teamSize":" 5 Programmierer",
+        "description":" 3D-Bomberman-ähnliches Spiel mit Wurfmechanik für Bomben.",
+        "tasks":[
+          "Konzeption und Implementierung einer herausfordernden KI mittels Behaviour Trees",
+          "Entwicklung der Game-Logik",
+          "Aufbau eines Message-Systems auf Basis von Dependency Injection",
+          "Implementierung des Ingame-UIs"
+         ],
+        "skills":[
+            "C#",
+            "Unity",
+            "KI",
+            "UI"
+        ]
+    },
+    {
+      "id":1,
+      "img":"converted/Dofus.png",
+      "name":"Dofus",
+      "year":"2022",
+      "category":["Game"],
+      "teamSize":" ca 20 Programmierer",
+      "description":" 2D-MMORPG, portiert von Flash auf Unity.", 
+      "tasks":[
+        "Neuentwicklung und Konvertierung des Tutorials",
+        "Implementierung des Hinweis-, Item-UI-Overlays und des Spielerprofils",
+        "Umsetzung der UI-Komponenten mit dem Unity UI Builder",
+        "Enge Zusammenarbeit mit Entwicklern von Unity während der Portierung"
+        ],
+      "skills":[
+          "C#",
+          "UXML",
+          "Unity",
+          "UI",
+          "Unittests"],
+        
+      "reference": {"link":"https://www.dofus.com/en/mmorpg/discover", "title":"Link zum Spiel"}
+    },
+    {
+      "id":2,
+      "img":"converted/BloodRage.png",
+      "name":"Blood Rage",
+      "year":"2020",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" Digitale Umsetzung des Brettspiels Blood Rage",
+      "tasks":[
+        "Konzeption und Implementierung der KI (Charakterverhalten, Schwierigkeitsgrade)",
+        "Implementierung von Karten- und Core-Game-Logik",
+        "Entwicklung des Tutorials mit geskripteter KI"
+       ],
+      "skills":[
+          "C#",
+          "Unity",
+          "KI",
+          "Unittests",
+          "UI"],
+      "reference": {"link":"https://store.steampowered.com/app/1015930/Blood_Rage_Digital_Edition/", "title":"Steam"}
+    },
+    {
+      "id":3,
+      "img":"converted/CUSwitch.png",
+      "name":"Catan Switch",
+      "year":"2019",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":"Portierung von Catan Universe auf die Nintendo Switch.", 
+      "tasks":[
+        "Anpassung des Multiplayers an Nintendo-Vorgaben",
+        "Vorbereitung und Umsetzung aller Anforderungen für den Nintendo Lotcheck",
+        "Optimierung des Speicherverhaltens zur Schonung der Konsole",
+        "Feinjustierung der KI-Schwierigkeitsgrade"
+       ],
+      "skills":[
+          "C#",
+          "JavaScript",
+          "NoSQL",
+          "Unity",
+          "Lead Entwickler",
+          "GameSparks",
+          "KI",
+          "UI",
+          "Nintendo"],
+      "reference": {"link":"https://www.youtube.com/watch?v=0_JvJf2MZ6M", "title":"youtube"}
+    },
+    {
+      "id":4,
+      "img":"converted/CU1.png",
+      "name":"Catan Universe",
+      "year":"2017",
+      "category":["Game"],
+      "teamSize":" 4-7 Programmierer",
+      "description":" Digitale Umsetzung von Catan mit Turnieren, Gilden und Crossplattform-Multiplayer.",
+       
+      "tasks":[
+        "Implementierung der Core-Game-Logik und Spielregeln",
+        "Entwicklung der KI für das Kartenspiel sowie Erweiterung der Brettspiel-KI",
+        "Aufbau des Multiplayers mit GameSparks und eines stabilen Send/Receive-Systems",
+        "Implementierung von der Inka Erweiterung und passender KI"
+       ],
+      "skills":[
+          "C#",
+          "JavaScript",
+          "NoSQL",
+          "Unity",
+          "GameSparks",
+          "KI",
+          "UI",
+          "ScrumMaster",
+          "Unittests"],
+      "reference": {"link":"https://catanuniverse.com/", "title":"Webseite"}
+    }, 
+    {
+      "id":5,
+      "img":"converted/DiamondDash.png",
+      "name":"Diamond Dash",
+      "year":"2015",
+      "category":["Game"],
+      "teamSize":" 3-6 Programmierer",
+      "description":" Match-3-Spiel mit umfangreichen Meta-Game-Systemen.",
+        
+      "tasks":[
+        "Portierung von Facebook auf Android mit Cocos2d-x",
+        "Entwicklung von Meta-Features (Ligen, Boosts, Missionen)",
+        "Menüintegration mit Cocos Builder für multiple Auflösungen"
+        ],
+      "skills":[
+          "C++",
+          "Cocos2d-x",
+          "Android",
+          "UI"],
+      "reference": {"link":"https://www.youtube.com/watch?v=mC67st37md8", "title":"youtube"}
+    },
+    {
+      "id":6,
+      "img":"converted/JellySplash.png",
+      "name":"Jelly Splash",
+      "year":"2013",
+      "category":["Game"],
+      "teamSize":" 3-6 Programmierer",
+      "description":" Match-3-Spiel mit Level-Progression und KakaoTalk-Anbindung.",
+      "tasks":[
+        "Portierung von Facebook auf Android mit Cocos2d-x",
+        "Implementierung spezieller „Jellys“ mit Zusatzfunktionen und Effekten",
+        "Menüintegration mit Cocos Builder für multiple Auflösungen"
+        ],
+      "skills":[
+          "C++",
+          "Cocos2d-x",
+          "Android",
+          "UI"
+        ],
+        
+      "reference": {"link":"https://apps.apple.com/us/app/jelly-splash-fun-puzzle-game/id645949180", "title":"Apple app store"}
+    },
+    {
+      "id":7,
+      "img":"converted/Stenger1.png",
+      "name":"Christiane Stengers Gedächtnis-Coach",
+      "year":"2013",
+      "category":["Game"],
+      "teamSize":" 1 Programmierer",
+      "description":" Gedächtnistrainer basierend auf den Merktechniken von Christiane Stenger.",
+        
+      "tasks":[
+        "Umsetzung jeder Merktechnik als eigenständiges Spiel",
+        "Implementierung sämtlicher Spiellogiken innerhalb von Zeit- und Budgetvorgaben",
+        "Komplette Menüintegration"
+        ],
+      "skills":[
+          "C++",
+          "Nintendo DS",
+          "Lead Entwickler",
+          "BitEngine",
+          "Lotcheck",
+          "UI"], 
+      "reference": {"link":"https://www.youtube.com/watch?v=Or26AhbQUKI", "title":"youtube"}
+      },
+    {
+      "id":8,
+      "img":"converted/Haba.png",
+      "name":"HABA Obstgarten",
+      "year":"2012",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" Digitale Umsetzung des Brettspiels Obstgarten mit zusätzlichen Lerninhalten.",
+      "tasks":[
+        "Entwicklung mit Cocos2d-x (C++) für iOS",
+        "Implementierung eines Minigames zur Visualisierung des Baumwachstums"
+        ],
+      "skills":[
+          "C++",
+          "Cocos2d-x",
+          "iOS"
+      ],
+      "reference": {"link":"https://www.youtube.com/watch?v=bQfZX0yhjG4", "title":"youtube"}
+  },
+
+    {
+      "id":9,
+      "img":"converted/Caracassonne.png",
+      "name":"Carcassonne",
+      "year":"2012",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" Eines der ersten Multiplayer-Spiele für Windows Phone 7, portiert von Android.",
+        
+      "tasks":[
+        "Übertragung und Verbesserung der KI-Implementierung in C#",
+        "Implementierung von Core-Gameplay-Elementen und drei Erweiterungen",
+        "Entwicklung eines Vorschaumodus für noch nicht gelegte Teile"
+        ],
+      "skills":[
+          "C#",
+          "KI",
+          "XAML",
+          "Windows Phone"],
+      "reference": {"link":"https://wikicarpedia.com/car/Digital_Versions#Carcassonne_[by_Exozet_for_Windows_Phone_7]", "title":"Wikicarpedia"}
+      },
+
+    {
+      "id":10,
+      "img":"converted/CatanClassic.png",
+      "name":"Catan Städte&Ritter",
+      "year":"2012",
+      "category":["Game"],
+      "teamSize":" 4 Programmierer",
+      "description":" Große Erweiterung für Catan nach Seefahrer.",
+        
+      "tasks":[
+        "Integration der Erweiterung in das Grundspiel",
+        "Erweiterung der KI für neue Spielmechaniken",
+        "Implementierung der Fortschrittskarten für Spieler und KI"
+        ],
+      "skills":[
+          "C++",
+          "KI",
+          "Android",
+          "Interne Engine"],     
+      "reference": {"link":"https://play.google.com/store/apps/details?id=com.exozet.android.catan&hl=de", "title":"Playstore"}
+      },
+  
+    {
+      "id":11,
+      "img":"converted/TierVIP.png",
+      "name":"Tierische VIP's",
+      "year":"2011",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" RPG über den Aufbau einer Tierpension für prominente Tierhalter.",
+        
+      "tasks":[
+        "Entwicklung eines Quest-Systems",
+        "Implementierung von Bau- und Erweiterungsmechaniken",
+        "Programmierung des Tier-Levelings und zweier Minigames"
+        ],
+      "skills":[
+          "C++",
+          "Nintendo DS",
+          "BitEngine",
+          "Gameplay"
+        ],
+      "reference": {"link":"https://www.youtube.com/watch?v=JPLoZiJRsdk", "title":"youtube"}
+      },
+
+    {
+      "id":12,
+      "img":"converted/Emily.png",
+      "name":"Emily the Strange",
+      "year":"2010",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" Rätselspiel rund um Emily und die Suche nach ihren Katzen.",
+        
+      "tasks":[
+        "Implementierung und teilweise Design aller Rätsel und Minigames"
+        ],
+      "skills":[
+          "C++",
+          "Nintendo DS",
+          "BitEngine",
+          "Game Design",
+          "Gameplay"],
+        
+      "reference": {"link":"https://www.youtube.com/watch?v=myHWXM759Ok", "title":"youtube"}
+      },
+
+    {
+      "id":13,
+      "img":"converted/VIPNews.png",
+      "name":"VIP-News",
+      "year":"2010",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" RPG über den Alltag einer Reporterin für ein VIP-Magazin.",
+        
+      "tasks":[
+        "Entwicklung des Dialog- und Quest-Systems",
+        "Implementierung der Spielersteuerung",
+        "Entwicklung von vier Minigames"
+        ],
+      "skills":[
+          "C++",
+          "Nintendo DS",
+          "BitEngine",
+          "Gameplay"],
+        
+      "reference": {"link":"https://www.youtube.com/watch?v=G2Clw9udfes", "title":"youtube"}
+      },
+
+    {
+      "id":14,
+      "img":"converted/Boyfriend.png",
+      "name":"My Boyfriend - Verliebt in einen Star",
+      "year":"2009",
+      "category":["Game"],
+      "teamSize":" 4 Programmierer",
+      "description":" RPG aus der Perspektive einer Schülerin die einen neuen Mitschüler bekommt.",
+        
+      "tasks":[
+        "Entwicklung der Spielarchitektur und des Quest-Systems",
+        "Implementierung von fünf Minigames"
+        ],
+      "skills":[
+          "C++",
+          "Nintendo DS",
+          "BitEngine",
+          "Gameplay"],
+      "hidden": {"tag":"reference", "link":"https://www.youtube.com/watch?v=N1yw4xI3lQ0", "title":"youtube"}
+      },
+    {
+      "id":15,
+      "img":"converted/CatanDS.png",
+      "name":"Catan DS",
+      "year":"2009",
+      "category":["Game"],
+      "teamSize":" 3 Programmierer",
+      "description":" Nintendo-DS-Version von Catan mit konvertierter Codebasis.",
+        
+      "tasks":[
+        "Implementierung der Spielregeln",
+        "Anpassung an der KI",
+        "Behebung von Memory Leaks",
+        "Unterstützung bei der Multiplayer-Entwicklung"
+        ],
+      "skills":[
+          "C++",
+          "Nintendo DS",
+          "Interne Engine",
+          "KI",
+          "Gameplay",
+          "Netzwerk"],
+      "reference": {"link":"https://www.youtube.com/watch?v=75HV4lyTRVw", "title":"youtube"}
+      },
+
+    {
+      "id":16,
+      "img":"converted/DawnOfBugs.png",
+      "name":"Dawn of Bugs",
+      "year":"2008",
+      "category":["Game"],
+      "teamSize":" 2 Programmierer",
+      "description":" RTS im postapokalyptischen Setting, Abschlussprojekt der Games Academy.",
+        
+      "tasks":[
+        "Implementierung des Kampf- und Levelsystems",
+        "Darstellung einfacher Einheitenformationen",
+        "Umsetzung von Shadern und visuellen Effekten"
+        ],
+      "skills":[
+          "C++",
+          "Vision Engine",
+          "Netzwerk",
+          "Gameplay"],
+      "reference": {"link":"https://www.youtube.com/watch?v=IlzzZr2Ecso", "title":"youtube"}
+      },
+    {
+      "id":17,
+      "img":"converted/TextParser.png",
+      "name":"Text Analyser (2025)",
+      "year":"2025",
+      "category":"Tool",
+      "description":" Bibliothek für grundlegende Textanalysen.",
+        
+      "tasks":[
+        "Entwurf einer wiederverwendbaren Analyse-Bibliothek",
+        "Implementierung von Wort-/Satzstatistiken, Häufigkeitsanalysen und Readability-Score",
+        "Erstellung automatisierter Tests zur Sicherstellung der Robustheit"
+        ],
+      "skills":[
+          "C++",
+          "Visual Studio",
+          "Unittests",
+          "Google Tests",
+          "DoxyGen"],
+
+      "reference": {"link":"https://github.com/AlexStillerr/Text-analyser", "title":"GitHub Repo"}
+      },
+
+    {
+      "id":18,
+      "img":"converted/finance.png",
+      "name":"Finanzen App",
+      "year":"2025",
+      "category":"Tool",
+      "description":" Tool zur Erfassung und Kategorisierung monatlicher Ausgaben.",
+        
+      "tasks":[
+        "Anbindung eines Google Sheets an eine Android-App",
+        "Implementierung stabiler App-Sheet-Kommunikation",
+        "Erstellung von Pixelart-Grafiken"
+        ],
+      "skills":[
+          "C#",
+          "Unity",
+          "UI",
+          "UXML",
+          "Google API",
+          "Pixelart"]
+    },
+
+    {
+      "id":19,
+      "img":"converted/MatchFour.png",
+      "name":"Vier Gewinnt AI",
+      "year":"2025",
+      "category":"App",
+      "description":" Selbstlernende KI für Vier Gewinnt (C# & Python).",
+        
+      "tasks":[
+        "Datenaustausch zwischen C#-Client und Python-Server via HTTP",
+        "Einsatz von Reinforcement Learning in Python",
+        "Rückgabe der berechneten Aktionen an die C#-Anwendung"
+        ],
+      "skills":[
+          "C#",
+          "Python",
+          "Visual Studio",
+          "WPF",
+          "HttpClient",
+          "AI",
+          "ML"],
+      "reference": {"link":"https://github.com/AlexStillerr/CSharp/tree/main/MatchFour", "title":"GitHub Repo C#"},
+      "reference2": {"link":"https://github.com/AlexStillerr/PythonSteps/tree/main/ReinforcementLearning", "title":"GitHub Repo Python"}
+      },
+    {
+      "id":20,
+      "img":"converted/LernQuiz.png",
+      "name":"Lern Quiz",
+      "year":"2025",
+      "category":"App",
+      "description":" Quiz zum Lernen von Programmierthemen.",
+        
+      "tasks":[
+        "Entwicklung mit Windows Forms",
+        "Integration KI-generierter Fragen"
+        ],
+      "skills":[
+          "C#",
+          "Windows Form",
+          "Visual Studio",
+          "UI"],
+      "reference": {"link":"https://github.com/AlexStillerr/CSharp/tree/main/Quiz", "title":"GitHub Repo"}
+      },
+
+    {
+      "id":21,
+      "img":"converted/MessageBus.png",
+      "name":"Message System",
+      "year":"2024",
+      "category":"Tool",
+      "description":" Event-basiertes Message-System für Unity.",
+        
+      "tasks":[
+        "Registrierung und Deregistrierung von Event-Listenern",
+        "Implementierung eines MessageBus-Interfaces",
+        "Typ-sicheres Event-Handling ohne Casts"
+        ],
+      "skills":[
+          "C#",
+          "Unity",
+          "Dependency Injection",
+          "Architektur"],
+      
+      "reference": {"link":"https://github.com/AlexStillerr/Alex-Game-Logic/tree/main/MessageSystem", "title":"GitHub Repo"}
+      },
+    
+    {
+      "id":22,
+      "img":"converted/SpeedHisto.png",
+      "name":"Speed Histologie",
+      "year":"2014",
+      "category":"App",
+      "description":" Lernquiz für Medizinstudenten im Auftrag der Universität Marburg.",
+        
+      "tasks":[
+        "Design und Implementierung von fünf Fragekategorien",
+        "Entwicklung mehrerer Schwierigkeitsstufen und Modi",
+        "Dynamisches Einlesen externer Fragen",
+        "Erstellung eines Installers"
+        ],
+      "skills":[
+        "C++",
+        "Cocos2d-x",
+        "UI",
+        "Gameplay",
+        "Game Design"]
+    },
+      
+      {
+        "id":23,
+        "img":"converted/tivitrain.png",
+        "name":"Tivi-Train",
+        "year":"2012",
+        "category":"Tool",
+        "teamSize":" 2 Programmierer",
+        "description":"Reha-Trainingssystem mit Sensormatte (Fraunhofer-Forschungsprojekt).",
+         
+        "tasks":[
+          "Visuelle Darstellung der Sensordaten",
+          "Implementierung der Menüführung"
+         ],
+        "skills":[
+            "C#",
+            "Unity",
+            "UI",
+            "API Anbindung"]
+      },
+      {
+        "id":24,
+        "img":"converted/FastEscapeStart.png",
+        "name":"Fast Escape",
+        "year":"2025",
+        "category":["Game"],
+        "description":" 5 Tage Game-Jam Projekt mit Time-Loop-Mechanik.",
+         
+        "tasks":[
+          "Entwicklung eines kompakten Game-Designs für kurze Spielsessions",
+          "Implementierung eines Lock-and-Key-Systems"
+         ],
+        "skills":[
+            "C#",
+            "Unity",
+            "PixelArt",
+            "Architektur",
+            "Game Design"],
+         
+        "reference": {"link":"https://squirrelcoder.itch.io/fast-escape", "title":"Zum Spiel"}
+        },
+      {
+        "id":25,
+        "img":"converted/Kniffel.png",
+        "name":"Kniffel",
+        "year":"2025",
+        "category":["Game"],
+        "description":" Lernprojekt mit Python und Pygame.",
+         
+        "tasks":[
+          "Implementierung der Kniffel-Regeln mittels Regex",
+          "Entwicklung von Animationen"
+         ],
+        "skills":[
+            "Python",
+            "PyGame",
+            "RegEx"],
+
+        "reference": {"link":"https://github.com/AlexStillerr/PythonSteps/tree/main/Kniffel", "title":"GitHub"}
+      },
+
+      {
+        "id":26,
+        "img":"converted/MaulwurfParty.png",
+        "name":"Maulwurfparty",
+        "year":"2025",
+        "category":["Game"],
+        "description":"Ein Maulwurf auf der Suche nach Futter. Du gräbst dich unter der Erde von einer Quelle zur nächsten und musst dir merken wo du nach oben willst.",
+         
+        "tasks":[
+          "Entwicklung des Game-Designs basierend auf einer Familienidee",
+          "Implementierung von UI mit Unity UI Builder",
+          "Entwicklung von vier Spielmodi und Gegner Schafen",
+          "Implementierung der Tunnel Ebene um zu graben und einzustürzen"
+         ],
+        "skills":[
+            "C#",
+            "Unity",
+            "Architektur",
+            "UXML",
+            "UI",
+            "Game Design",
+            "PixelArt"
+          ]
+        }
+    ]

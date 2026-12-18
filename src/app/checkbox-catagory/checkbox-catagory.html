@@ -1,0 +1,11 @@
+<section>
+    <h4 class="{{titleLayout}} checkboxHead">{{title}}</h4>
+    <div class="checkboxSection">
+        @for (skill of skillList; track $index) {
+            <div>
+                <input type="checkbox" id="{{skill.name}}" name="{{skill.name}}" value="{{skill.name}}" (change)="selectBox($event)">
+                <label for="{{skill.name}}">{{skill.name}} ({{skill.count}})</label>
+            </div>
+        }
+    </div>
+</section>

@@ -1,0 +1,18 @@
+<article>
+    <section>
+        <app-filter 
+            [projectCount]="selectedProjects.length" 
+            [projectMax]="allProjects.length"
+            [skillList]="importantSkills"
+            (filterChange)="changeSelectedProjects($event)">
+        </app-filter>
+    </section>
+    <!--<section class="sorted">
+        <p>Sorted by</p><p>1 oder 2 pro zeile</p>
+    </section>-->
+    <section class="projectList">
+        @for (item of selectedProjects; track item.id) {
+          <app-project [project]="item" class="subBackground testing"> </app-project>
+        }
+    </section>
+</article>

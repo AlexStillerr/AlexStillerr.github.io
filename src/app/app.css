@@ -1,0 +1,45 @@
+/* :host {
+  display: block;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: Inter, system-ui, sans-serif;
+} */
+
+/* body {
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #1e293b;
+}
+
+main {
+  background: #0f172a;
+}
+
+footer {
+  background: #1e293b;
+} */
+
+/* section {
+  scroll-margin-top: 84px;
+}
+
+@media (max-width: 768px) {
+  section {
+    scroll-margin-top: 80px;
+  }
+} */
+
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}

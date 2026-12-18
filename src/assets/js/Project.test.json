@@ -1,0 +1,23 @@
+[
+    {
+      "id":0,
+        "img":"DestructionDudes.png",
+        "name":"Destruction Dudes",
+        "year":"2023",
+        "category":["Game"],
+        "teamSize":" 5 Programmierer",
+        "description":" 3D-Bomberman-ähnliches Spiel mit Wurfmechanik für Bomben.",
+        "tasks":[
+          "Konzeption und Implementierung einer herausfordernden KI mittels Behaviour Trees",
+          "Entwicklung der Game-Logik",
+          "Aufbau eines Message-Systems auf Basis von Dependency Injection",
+          "Implementierung des Ingame-UIs"
+         ],
+        "skills":[
+            "C#",
+            "Unity",
+            "AI",
+            "UI"
+        ]
+    }
+]
