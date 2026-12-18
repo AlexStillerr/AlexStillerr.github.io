@@ -114,7 +114,6 @@ export class Filter {
 
   selectSkill(event: Event )
   {
-    console.log("bubu");
     const ele = (event.target as HTMLInputElement);
     const names = ele.value;
     if(this.selectedSkill.includes(names))

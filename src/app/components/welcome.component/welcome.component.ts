@@ -21,7 +21,7 @@ import { PersonalInfoService } from '../../service/personalInfoService';
     }
   </section>
   <section class="projectOverview">
-    <article>
+    <article class="projectListContainer">
       <h3>Lieblingsprojekte</h3>
       <div class="projectList">
         @for (item of selectedProjects; track item.id) {

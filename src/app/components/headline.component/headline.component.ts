@@ -37,29 +37,11 @@ import { Component } from '@angular/core';
     }
 
     @media (min-width: 768px)
-    {/*
+    {
       .site-nav {
         flex-wrap: wrap;
         justify-content: space-between;
       }
-
-      .nav-links {
-        width: 100%;
-        max-height: 0;
-        overflow: hidden;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.75rem;
-        margin-top: 0.9rem;
-        transition: max-height 0.3s ease, opacity 0.3s ease;
-        opacity: 0;
-      }
-
-      .nav-links a {
-        width: 100%;
-        padding: 0.6rem 0;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      }*/
     }
   `,
 })
